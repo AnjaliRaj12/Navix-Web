@@ -358,7 +358,7 @@ Contributions are welcome — please read [`CONTRIBUTING.md`](CONTRIBUTING.md) f
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE).
 
 ## 👤 Author
-**[Anjali Raj]** — [GitHub](https://github.com/AnjaliRaj12) · [LinkedIn](www.linkedin.com/in/anjali-raj-7836a92a3)
+**[Anjali Raj]** — [GitHub](https://github.com/AnjaliRaj12) · [LinkedIn](htttps://www.linkedin.com/in/anjali-raj-7836a92a3)
 
 <div align="center">
 
