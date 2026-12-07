@@ -4,7 +4,7 @@ Thanks for your interest! Contributions, issues and feature requests are welcome
 
 ## Getting started
 ```bash
-git clone https://github.com/YOUR_USERNAME/navix-web.git
+git clone https://github.com/AnjaliRaj12/navix-web.git
 cd navix-web
 npm install
 cp .env.example .env.local   # optional: add GOOGLE_MAPS_API_KEY
