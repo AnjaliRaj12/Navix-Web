@@ -358,10 +358,8 @@ Contributions are welcome — please read [`CONTRIBUTING.md`](CONTRIBUTING.md) f
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE).
 
 ## 👤 Author
-**[YOUR NAME]** — [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR_HANDLE)
+**[Anjali Raj]** — [GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR_HANDLE)
 
 <div align="center">
-
-⭐ If you found this project interesting, consider giving it a star!
 
 </div>
